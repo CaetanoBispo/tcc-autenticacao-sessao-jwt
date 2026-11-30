@@ -1,0 +1,274 @@
+{
+  "metrics": {
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 169.12002002474387,
+        "min": 0.5296,
+        "med": 5.1139,
+        "max": 4078.9073,
+        "p(90)": 235.72592000000012,
+        "p(95)": 539.2500149999998,
+        "p(99)": 3007.3439120000007
+      }
+    },
+    "http_req_duration": {
+      "contains": "time",
+      "values": {
+        "p(90)": 226.50485000000015,
+        "p(95)": 499.87744499999843,
+        "p(99)": 2995.862471,
+        "avg": 164.25483721210045,
+        "min": 0.5296,
+        "med": 5.0777,
+        "max": 4077.5368
+      },
+      "type": "trend"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.08187475077346171,
+        "min": 0,
+        "med": 0,
+        "max": 61.3702,
+        "p(90)": 0,
+        "p(95)": 0.5275799999999995,
+        "p(99)": 1.0854079999999964
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0.5718,
+        "p(95)": 0.6668499999999996,
+        "p(99)": 1.512049,
+        "avg": 0.14862370230319738,
+        "min": 0,
+        "med": 0,
+        "max": 13.5437
+      }
+    },
+    "jwt_blocklist_profile_duration": {
+      "values": {
+        "max": 4077.5368,
+        "p(90)": 235.67204000000007,
+        "p(95)": 537.6758549999998,
+        "p(99)": 3000.6946290000014,
+        "avg": 168.5283788441146,
+        "min": 0.5296,
+        "med": 5.002549999999999
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 5658,
+        "fails": 0
+      },
+      "thresholds": {
+        "rate==1": {
+          "ok": true
+        }
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 2329863,
+        "rate": 72388.74430018135
+      }
+    },
+    "jwt_blocklist_profile_receiving": {
+      "contains": "time",
+      "values": {
+        "p(90)": 0.57043,
+        "p(95)": 0.6591449999999992,
+        "p(99)": 1.5114150000000002,
+        "avg": 0.14605334040296966,
+        "min": 0,
+        "med": 0,
+        "max": 13.5437
+      },
+      "type": "trend"
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "fails": 5818,
+        "rate": 0,
+        "passes": 0
+      },
+      "thresholds": {
+        "rate==0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 0.5531499999999997,
+        "p(99)": 5.374125999999995,
+        "avg": 0.20092438982468203,
+        "min": 0,
+        "med": 0,
+        "max": 68.9116,
+        "p(90)": 0
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.14923305259539357,
+        "min": 0,
+        "med": 0,
+        "max": 63.1308,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 4.117052999999998
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 256,
+        "min": 256,
+        "max": 256
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 180.76501250865616,
+        "count": 5818
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 0,
+        "max": 256,
+        "value": 1
+      }
+    },
+    "dropped_iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 343,
+        "rate": 10.656995409155906
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 5.0777,
+        "max": 4077.5368,
+        "p(90)": 226.50485000000015,
+        "p(95)": 499.87744499999843,
+        "p(99)": 2995.862471,
+        "avg": 164.25483721210045,
+        "min": 0.5296
+      }
+    },
+    "http_req_tls_handshaking": {
+      "contains": "time",
+      "values": {
+        "p(99)": 0,
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "type": "trend"
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 4077.5368,
+        "p(90)": 225.98316000000017,
+        "p(95)": 499.87744499999843,
+        "p(99)": 2995.68239,
+        "avg": 164.0243387590237,
+        "min": 0.5296,
+        "med": 4.995
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 1852295,
+        "rate": 57550.726855400695
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 5658,
+        "rate": 175.7938193148808
+      }
+    }
+  },
+  "root_group": {
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": [
+        {
+          "name": "Acesso ao Perfil JWT Blocklist autorizado",
+          "path": "::Acesso ao Perfil JWT Blocklist autorizado",
+          "id": "cffb7ddf035e82e8c29fb311a8f3b444",
+          "passes": 5658,
+          "fails": 0
+        }
+      ],
+    "name": ""
+  },
+  "options": {
+    "summaryTimeUnit": "",
+    "noColor": false,
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ]
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 32185.4319
+  },
+  "parametros_tcc": {
+    "mecanismo": "JWT com Blocklist Redis",
+    "taxa_programada": 200,
+    "duracao_segundos": 30,
+    "identidades": 160,
+    "vus_disponiveis": 256,
+    "iteracoes_descartadas": 343
+  }
+}

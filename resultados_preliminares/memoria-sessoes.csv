@@ -1,0 +1,2 @@
+﻿"timestamp","cenario","sessoes","node_rss_mb","node_heap_used_mb","api_container_bytes","redis_container_bytes","redis_used_bytes","redis_rss_bytes","redis_dataset_bytes"
+"2026-11-13 11:36:26","diagnostico-atual","534","73,59","13,81","28307456","26861568","1741480","23207936","246984"

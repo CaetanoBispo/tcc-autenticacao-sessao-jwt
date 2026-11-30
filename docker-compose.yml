@@ -1,0 +1,25 @@
+
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - PORT=3000
+      - SESSION_STORE=redis
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - SESSION_SECRET=segredo_sessao_tcc_dev
+      - JWT_SECRET=segredo_jwt_tcc_dev
+      - BENCHMARK_MODE=true
+    cpus: 2.0
+    mem_limit: 512m
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+    cpus: 0.5
+    mem_limit: 256m

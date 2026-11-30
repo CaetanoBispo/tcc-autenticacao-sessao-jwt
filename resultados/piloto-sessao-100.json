@@ -1,0 +1,289 @@
+{
+  "state": {
+    "testRunDurationMs": 30983.4675,
+    "isStdOutTTY": true,
+    "isStdErrTTY": true
+  },
+  "metrics": {
+    "data_sent": {
+      "values": {
+        "count": 577625,
+        "rate": 18643.006952014006
+      },
+      "type": "counter",
+      "contains": "data"
+    },
+    "http_req_tls_handshaking": {
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      },
+      "type": "trend"
+    },
+    "http_req_waiting": {
+      "values": {
+        "p(90)": 13.8319,
+        "p(95)": 40.28165499999997,
+        "p(99)": 322.2212549999991,
+        "avg": 16.387380098039277,
+        "min": 0.8486,
+        "med": 6.48875,
+        "max": 788.2962
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 2.0484,
+        "p(90)": 0,
+        "p(95)": 0.5522449999999998,
+        "p(99)": 0.6534819999999999,
+        "avg": 0.0422351633986928,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "checks": {
+      "values": {
+        "rate": 1,
+        "passes": 3000,
+        "fails": 0
+      },
+      "thresholds": {
+        "rate==1": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "session_profile_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 20.043632900000038,
+        "min": 1.9044,
+        "med": 7.94625,
+        "max": 819.2115,
+        "p(90)": 17.8575,
+        "p(95)": 50.794509999999846,
+        "p(99)": 392.43810099999945
+      }
+    },
+    "dropped_iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 0,
+        "rate": 0
+      },
+      "thresholds": {
+        "count==0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 387.60332199999885,
+        "avg": 19.949005490196118,
+        "min": 1.9044,
+        "med": 7.981400000000001,
+        "max": 819.2115,
+        "p(90)": 17.8575,
+        "p(95)": 50.649154999999965
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 51.993069999999676,
+        "p(99)": 394.33845699999983,
+        "avg": 20.456468933333362,
+        "min": 1.9044,
+        "med": 8.26765,
+        "max": 823.3311,
+        "p(90)": 18.88901
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 3000,
+        "rate": 96.82583138894961
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 60,
+        "min": 60,
+        "max": 60
+      }
+    },
+    "http_req_duration{tipo:perfil}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 7.94625,
+        "max": 819.2115,
+        "p(90)": 17.8575,
+        "p(95)": 50.794509999999846,
+        "p(99)": 392.43810099999945,
+        "avg": 20.04363290000004,
+        "min": 1.9044
+      },
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_blocked": {
+      "values": {
+        "p(95)": 0,
+        "p(99)": 1.8417839999999996,
+        "avg": 0.050577941176470596,
+        "min": 0,
+        "med": 0,
+        "max": 7.7047,
+        "p(90)": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.03826130718954249,
+        "min": 0,
+        "med": 0,
+        "max": 7.7047,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 1.5730399999999936
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 7.981400000000001,
+        "max": 819.2115,
+        "p(90)": 17.8575,
+        "p(95)": 50.649154999999965,
+        "p(99)": 387.60332199999885,
+        "avg": 19.949005490196118,
+        "min": 1.9044
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 3.519390228758166,
+        "min": 0,
+        "med": 1.264,
+        "max": 219.1629,
+        "p(90)": 3.7353699999999987,
+        "p(95)": 10.690719999999986,
+        "p(99)": 55.235055999999815
+      }
+    },
+    "session_profile_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 3.5072242333333343,
+        "min": 0,
+        "med": 1.25685,
+        "max": 219.1629,
+        "p(90)": 3.7259,
+        "p(95)": 10.687635,
+        "p(99)": 55.98452199999988
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 863865,
+        "rate": 27881.482277604984
+      }
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 3060
+      },
+      "thresholds": {
+        "rate==0": {
+          "ok": true
+        }
+      },
+      "type": "rate"
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 3060,
+        "rate": 98.7623480167286
+      }
+    },
+    "vus": {
+      "values": {
+        "value": 1,
+        "min": 0,
+        "max": 50
+      },
+      "type": "gauge",
+      "contains": "default"
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": [
+        {
+          "fails": 0,
+          "name": "Acesso ao Perfil de Sessao autorizado",
+          "path": "::Acesso ao Perfil de Sessao autorizado",
+          "id": "f647f35eda507a2f6c501aad78f9f41a",
+          "passes": 3000
+        }
+      ]
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  }
+}
