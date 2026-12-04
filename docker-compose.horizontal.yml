@@ -1,4 +1,3 @@
-
 services:
   api1:
     build: .
@@ -31,14 +30,14 @@ services:
       - redis
 
   redis:
-    image: redis:alpine
+    image: redis:alpine@sha256:ba6e394f6acc2a695ef1b6944f161b9ca813711739be68319fa0db3470673f1d
     ports:
       - "127.0.0.1:6379:6379"
     cpus: 0.5
     mem_limit: 256m
 
   nginx:
-    image: nginx:alpine
+    image: nginx:alpine@sha256:62ff2089abf5a9ed33bd232895bef5e22f7bb4b200675cec49a5ebc48e3d4ac8
     ports:
       - "127.0.0.1:3000:80"
     volumes:

@@ -1,0 +1,5 @@
+node_modules/
+cookies-sessao-revogacao.txt
+.env
+.env.*
+!.env.example
